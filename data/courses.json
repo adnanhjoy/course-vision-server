@@ -1,0 +1,23 @@
+[
+    {
+        "id" : "course_v_01",
+        "name": "Javascript",
+        "details" : "This is JavaScrip Course for Beginner to Advanced",
+        "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/512px-Unofficial_JavaScript_logo_2.svg.png",
+        "enroll": 500
+    },
+    {
+        "id" : "course_v_02",
+        "name": "Networking",
+        "details" : "This is Networking Course for Beginner to Advanced",
+        "img": "https://www.cisco.com/c/dam/assets/swa/img/anchor-info/wat-is-lan-1-628x353.png",
+        "enroll": 200
+    },
+    {
+        "id" : "course_v_03",
+        "name": "Python",
+        "details" : "This is Python Course for Beginner to Advanced",
+        "img": "https://www.freecodecamp.org/news/content/images/2022/02/Banner-10.png",
+        "enroll": 300
+    }
+]

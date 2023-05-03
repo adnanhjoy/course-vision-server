@@ -1,0 +1,38 @@
+[
+    {
+        "id": "javascript_01",
+        "course_id": "course_v_01",
+        "title": "JavaScript Basic to Advanced",
+        "details": "In Javascript, the Map.get() method is used to return a particular element among all the elements which are present in a map. This method gets the item key to be returned in the form of an argument and returns the item which is linked with the mentioned key passed as an argument. If the key which is passed in the form of an argument is not available on the map, then unreturned is returned by this method. Let us look into more details on get a method in JavaScript.",
+        "img": "https://cdn.educba.com/academy/wp-content/uploads/2020/09/JavaScript-get-Method.jpg",
+        "rating": 4.5,
+        "price": 500
+    },
+    {
+        "id": "javascript_02",
+        "course_id": "course_v_01",
+        "title": "React Basic to Advanced",
+        "details": "JavaScript has made is huge in the last two decades. Moreover, the emergence of frameworks based out of JavaScript has increased its popularity by a thousand folds. There’s figuratively no word that exists, that hasn’t had a JavaScript framework named after it.You have Angular, Aurelia, Backbone, Chaplin, Cappuccino, Echo, Ember, and the list goes on to Wakanda framework. Do you see what we want to say? JavaScript frameworks are just everywhere! However, there’s one framework that has renowned itself as a top contender in the race to be the best of the best. Yes, we are talking about React.js.",
+        "img": "https://www.alphalogicinc.com/wp-content/uploads/2019/03/Why-ReactJS-is-ideal.jpg",
+        "rating": 4.5,
+        "price": 500
+    },
+    {
+        "id": "javascript_03",
+        "course_id": "course_v_01",
+        "title": "Angular Basic to Advanced",
+        "details": "The word Angular is a buzzword in the market, and most of the people in the tech world are talking about the framework Angular that What is Angular, why we need this, how it works, what are the advantages and disadvantages over another frameworks and most importantly that how can we learn it as soon as possible. In this guide, most probably we will discuss the introduction of Angular, its version history, and so on, so let’s start with the introductory part.",
+        "img": "https://dotnettrickscloud.blob.core.windows.net/article/120220722154222.webp",
+        "rating": 4.5,
+        "price": 500
+    },
+    {
+        "id": "javascript_04",
+        "course_id": "course_v_01",
+        "title": "Vue Basic to Advanced",
+        "details": "Vue.js is a progressive JavaScript frontend framework written by Evan You. It's one of the most powerful and easy to learn frameworks, and it has over 9.5 million downloads per month. In September 2020, Vue 3 core was released. The new Vue.js release introduces some cool new features but also some breaking changes.",
+        "img": "https://www.freecodecamp.org/news/content/images/2021/06/Cover_migration_vue_2_3.jpg",
+        "rating": 4.5,
+        "price": 500
+    }
+]
