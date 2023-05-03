@@ -22,6 +22,12 @@ app.get('/course/:id', (req, res) => {
     res.send(newCourse);
 })
 
+app.get('/course-detail/:id', (req, res) =>{
+    const id = req.params.id;
+    const newCourse = allCourse.find(c => c.id === id);
+    res.send(newCourse);
+})
+
 app.listen(port, () => {
     console.log('Course Vision Runnig Port', port)
 })
